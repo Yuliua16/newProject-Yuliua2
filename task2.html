@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <nav>
+        <a href="#findtext" class="text">О проекте</a>
+        <a href="#findtext1" class="text1">Направления</a>
+        <a href="#findtext2" class="text2">Галерея</a>
+        <a href="#findtext3" class="text3">Планирование</a>
+        <a href="#findtext4" class="text4">Контакты</a>
+    </nav>
+</header>
+
+<main> 
+
+    <section class="colored-section">
+        <h1 id="findtext">О проекте</h1>
+        <p>Добро пожаловать на сайт "Путешествия по России!" Здесь вы найдете информацию о самых интересных местах нашей страны.</p>
+        <p>Россия - самая большая страна в мире, и на ее территории расположено множество уникальных природных и культурных достопримечательностей.</p>
+    </section>
+
+    <section class="colored-section">
+        <h1 id="findtext1">Популярные направления</h1>
+        <h2>Топ-5 направлений для путешествий по России</h2>
+    <ol>
+        <li>Озеро Байкал</li>
+        <li>Камчатка</li>
+        <li>Золотое кольцо России</li>
+        <li>Алтай</li>
+        <li>Калининградская область</li>
+         </ol>
+         <h2>Сравнение направлений</h2>
+         
+    <table class="table1">
+    <tr>
+        <th>Направление</th>
+        <th>Лучшее время для посещений</th>
+        <th>Средняя стоимость поездки</th>
+    </tr>
+    <tr>
+        <td>Озеро Байкал</td>
+        <td>Июль-август</td>
+        <td>30 000 руб.</td>
+    </tr>
+    <tr>
+        <td>Камчатка</td>
+        <td>Июль-сентябрь</td>
+        <td>70 000 руб.</td>
+    </tr>
+     <tr>
+        <td>Золотое кольцо</td>
+        <td>Май-сентябрь</td>
+        <td>20 000 руб.</td>
+    </tr>
+     <tr>
+        <td>Алтай</td>
+        <td>Июнь-август</td>
+        <td>25 000 руб.</td>
+    </tr>
+  </table>
+  </section>
+
+  <section class="colored-section">
+        <h1 id="findtext2">Галерея</h1>
+
+        <h2>Озеро Байкал</h2>
+        <img src="Байкал.jpg" height="300px" width="500">
+        <p>Озеро Байкал - самое глубокое озеро в мире</p>
+        
+        <h2>Камчатка</h2>
+        <img src="Камчатка.jpg" height="300px" width="500">
+        <p>Камчатка - край вулканов и гейзеров</p>
+
+        <h2>Алтай</h2>
+        <img src="Алтай.jpg" height="300px" width="500">
+        <p>Алтай - горный край с уникальной природой</p>
+        
+        <p>Больше фотографий вы можете найти на наших ресурсах:</p>
+        <ul>
+        <li><a href="https://wikiway.com/russia/ozero-baykal/photo/" target="_blank">Фото Байкала</a></li>
+        <li><a href="https://wikiway.com/russia/kamchatka/photo/" target="_blank">Фото Камчатки</a></li>
+        <li><a href="https://wikiway.com/russia/altayskie-gory/photo/" target="_blank">Фото Алтая</a></li>  
+    </ul>
+ </section>
+
+ <section class="colored-section">
+        <h1 id="findtext3">Планирование путешествия</h1>
+
+        <form action="#" method="post">
+        <label for="user_name" class="label1"><b>Ваше имя:</b></label><br>
+        <input type="textid" name="name" id="user_name" placeholder="Введите имя"> <br>
+        <label for="email" class="label2"><b>Email:</b></label><br>
+        <input type="email" name="email" id="user_email" placeholder="email"> <br>
+        <label for="user_direction" class="label3"><b>Выберите направление:</b></label><br>
+         <select name="direction" id="user_direction">
+            <option value="vibor">--Выберите направление--</option>
+            <option value="baik">Озеро Байкал</option>
+            <option value="kamc">Камчатка</option>
+            <option value="gold">Золотое кольцо</option>
+            <option value="altai">Алтай</option>
+        </select>
+    </form>
+       
+      <p>
+       <label for="tip"><b>Тип путешествия:</b></label><br>
+       <label for="indiv" class="ia">Индивидуальное</label>
+       <input type="radio" id="indi1" name="test" value="indiv"><br>
+       <p><label for="group" class="ai">Групповое</label>
+       <input type="radio" id="gr1" name="test" value="group"><br></p>
+     </p>
+
+    
+    <table class="table2">
+    <caption><b>Дополнительные услуги</b></caption>
+    <tr class="tr1">
+        <td class="td1"><label for="myCheckbox" class="re">Гид</label></td>
+        <td class="td1"><input type="checkbox" name="agr" value="yes" id="myCheckbox1"></tr></td> 
+     <tr class="tr1">
+         <td class="td1"><label for="trans" class="ref">Трансфер</label></td>
+         <td class="td1"><input type="checkbox" name="agrqq" value="yes" id="trans1"></tr></td>
+     <tr class="tr1">
+    <td class="td1"><label for="strax" class="rer">Страховка</label></td>
+    <td class="td1"><input type="checkbox" name="agrr" value="yes" id="strax1"></tr class="tr1"></tr></td>
+    </table>
+    
+    <p>
+<label for="message"><b>Комментарии и пожелания:</b></label><br>
+<textarea name="message" id="message" rows="3" cols="100" widht:99%></textarea></p>
+
+<p>
+   <input type="submit" class="otp" value="Отправить заявку"> 
+   <input type="button" class="och" value="Очистить форму"> <br>                                                                       
+</p>
+ </section>
+</main>
+ 
+<footer id="findtext4"><h1><b>Контакты</b></h1>
+    <p>Свяжитесь с нами для получения дополнительной информации:</p>
+<ul>
+        <li>Телефон: <a href="tel:+71234567777">+7(123) 456-77-77</a></li>
+        <li>Email: <a href="mailto:info@travel-russia.ru">info@travel-russia.ru</a></li>
+        <li>Адрес: г. Москва, ул. Путешественников д.10</li>
+</ul>
+</footer>
+
+
+<div class="element">
+<p class="end">&copy; 2025 Путешествия по России. Все права защищены.</p>
+   </div>
+
+</body>
+</html>
